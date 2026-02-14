@@ -7,8 +7,12 @@ dotenv.config();
 
 const app = express();
 app.use(cors({
-  origin: "https://experiment2of2.netlify.app/"
+  origin: [
+    "https://experiment2of2.netlify.app",
+    "http://localhost:5173"
+  ]
 }));
+
 app.use(express.json());
 
 const PORT = process.env.PORT || 4000;
